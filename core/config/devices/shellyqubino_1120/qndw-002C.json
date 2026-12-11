@@ -1,0 +1,56 @@
+{
+    "name": "QNDW-002C Shelly Wave Door/Window",
+    "type": "Ouverture",
+    "comlink": "",
+    "remark": "",
+    "versions": {
+        "256": [
+            "129"
+        ]
+    },
+    "configuration": {
+        "battery_type": "CR2032"
+    },
+    "properties": {
+        "Luminance": {},
+        "Direction": {},
+        "Battery": {},
+        "Indicator": {},
+        "Notification|alarmLevel": {"type": "alarmLevel"}
+    },
+    "commands": [
+        {
+            "name": "Porte",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 1,
+            "configuration": {
+                "class": 113,
+                "endpoint": 0,
+                "property": "Access Control-Door state",
+                "calculValueOffset": "#value#!=23"
+            },
+            "subtype": "binary",
+            "display": {
+                "invertBinary": "1",
+                "generic_type": "OPENING"
+            },
+            "template": {
+                "dashboard": "timeDoor",
+                "mobile": "timeDoor"
+            }
+        },
+        {
+            "name": "Tilt",
+            "type": "info",
+            "isVisible": 1,
+            "isHistorized": 1,
+            "configuration": {
+                "class": 113,
+                "endpoint": 0,
+                "property": "Access Control-Door tilt state"
+            },
+            "subtype": "binary"
+        }
+    ]
+}
