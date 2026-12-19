@@ -1,0 +1,17 @@
+{
+    "name": "IBT4ZWAVE",
+    "type": "Portail",
+    "comlink": "",
+    "remark": "Interface BusT4 vers Z-Wave pour motorisations de portail et porte de garage Nice",
+    "imglink": "",
+    "versions": {
+        "9216": [
+            "4096"
+        ]
+    },
+    "properties": {
+        "Multilevel": {
+            "type": "onlevel-barrier"
+        }
+    }
+}

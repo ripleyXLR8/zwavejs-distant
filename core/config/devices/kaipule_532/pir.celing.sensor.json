@@ -1,0 +1,30 @@
+{
+    "name": "PIR celing sensor",
+    "type": "Présence",
+    "comlink": "",
+    "remark": "",
+    "imglink": "kaipule.pir",
+    "configuration": {
+        "battery_type": "2x1.5V AA"
+    },
+    "versions": {
+        "3": [
+            "2"
+        ]
+    },
+    "properties": {
+        "Motion": {
+            "type": "binary-motion",
+            "dashboard": "presence",
+            "mobile": "presence"
+        },
+        "Tamper": {
+            "type": "binary-tamper",
+            "returnStateTime": 1,
+            "returnStateValue": 0,
+            "dashboard": "alert",
+            "mobile": "alert"
+        },
+        "Battery": {}
+    }
+}
